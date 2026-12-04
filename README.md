@@ -24,7 +24,7 @@ pip install wandb
 
 ## الكلمات اللي بتضيفها
 
-**2450 عنصراً عربياً** (الدوال: 2021، الثوابت: 429).
+**2437 عنصراً عربياً** (الدوال: 2014، الثوابت: 423).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -1925,13 +1925,6 @@ pip install wandb
 | `واندب_ينتيجراتيون_تورتش_واندب_تورتش_سجل_تراك_حدّث` | `wandb.integration.torch.wandb_torch.log_track_update` | دالة |
 | `واندب_ينتيجراتيون_تورتش_واندب_تورتش_سجل_تراك_ينيت` | `wandb.integration.torch.wandb_torch.log_track_init` | دالة |
 | `واندب_ينتيجراتيون_تورتش_واندب_تورتش_نيستيد_شاب` | `wandb.integration.torch.wandb_torch.nested_shape` | دالة |
-| `واندب_ينتيجراتيون_تينسوربورد_سجل_تف_سوماري_إلى_قاموس` | `wandb.integration.tensorboard.log.tf_summary_to_dict` | دالة |
-| `واندب_ينتيجراتيون_تينسوربورد_سجل_ريسيت_حالة` | `wandb.integration.tensorboard.log.reset_state` | دالة |
-| `واندب_ينتيجراتيون_تينسوربورد_سجل_ماك_نداري` | `wandb.integration.tensorboard.log.make_ndarray` | دالة |
-| `واندب_ينتيجراتيون_تينسوربورد_سجل_ناميسباسيد_تاج` | `wandb.integration.tensorboard.log.namespaced_tag` | دالة |
-| `واندب_ينتيجراتيون_تينسوربورد_سجل_هيستوري_يماج_مفتاح` | `wandb.integration.tensorboard.log.history_image_key` | دالة |
-| `واندب_ينتيجراتيون_تينسوربورد_مونكيباتش_باتش` | `wandb.integration.tensorboard.monkeypatch.patch` | دالة |
-| `واندب_ينتيجراتيون_تينسوربورد_مونكيباتش_ونباتش` | `wandb.integration.tensorboard.monkeypatch.unpatch` | دالة |
 | `واندب_ينتيجراتيون_جيم_مونيتور` | `wandb.integration.gym.monitor` | دالة |
 | `واندب_ينتيجراتيون_ديفوسيرس_بيبيلين_ريسولفير_ديفوسيرس_بيبيلين_ريسولفير` | `wandb.integration.diffusers.pipeline_resolver.DiffusersPipelineResolver` | دالة |
 | `واندب_ينتيجراتيون_ديفوسيرس_ريسولفيرس_مولتيمودال_ديفوسيرس_مولتي_مودال_بيبيلين_ريسولفير` | `wandb.integration.diffusers.resolvers.multimodal.DiffusersMultiModalPipelineResolver` | دالة |
@@ -2398,12 +2391,6 @@ pip install wandb
 | `واندب_ينتيجراتيون_تورتش_واندب_تورتش_LOG_TRACK_COUNT` | `wandb.integration.torch.wandb_torch.LOG_TRACK_COUNT` | ثابت |
 | `واندب_ينتيجراتيون_تورتش_واندب_تورتش_LOG_TRACK_ثريشولد` | `wandb.integration.torch.wandb_torch.LOG_TRACK_THRESHOLD` | ثابت |
 | `واندب_ينتيجراتيون_تورتش_واندب_تورتش_TYPE_تشيكينج` | `wandb.integration.torch.wandb_torch.TYPE_CHECKING` | ثابت |
-| `واندب_ينتيجراتيون_تينسوربورد_سجل_TYPE_تشيكينج` | `wandb.integration.tensorboard.log.TYPE_CHECKING` | ثابت |
-| `واندب_ينتيجراتيون_تينسوربورد_مونكيباتش_تينسوربورد_C_مودول` | `wandb.integration.tensorboard.monkeypatch.TENSORBOARD_C_MODULE` | ثابت |
-| `واندب_ينتيجراتيون_تينسوربورد_مونكيباتش_تينسوربورد_X_مودول` | `wandb.integration.tensorboard.monkeypatch.TENSORBOARD_X_MODULE` | ثابت |
-| `واندب_ينتيجراتيون_تينسوربورد_مونكيباتش_تينسوربورد_بيتورتش_مودول` | `wandb.integration.tensorboard.monkeypatch.TENSORBOARD_PYTORCH_MODULE` | ثابت |
-| `واندب_ينتيجراتيون_تينسوربورد_مونكيباتش_تينسوربورد_وريتير_مودول` | `wandb.integration.tensorboard.monkeypatch.TENSORBOARD_WRITER_MODULE` | ثابت |
-| `واندب_ينتيجراتيون_تينسوربورد_مونكيباتش_تينسورفلو_PY_مودول` | `wandb.integration.tensorboard.monkeypatch.TENSORFLOW_PY_MODULE` | ثابت |
 | `واندب_ينتيجراتيون_ديفوسيرس_ريسولفيرس_وتيلس_TYPE_تشيكينج` | `wandb.integration.diffusers.resolvers.utils.TYPE_CHECKING` | ثابت |
 | `واندب_ينتيجراتيون_ساجيماكير_فيليس_SM_PARAM_إعداد` | `wandb.integration.sagemaker.files.SM_PARAM_CONFIG` | ثابت |
 | `واندب_ينتيجراتيون_ساجيماكير_فيليس_SM_سيكريتس` | `wandb.integration.sagemaker.files.SM_SECRETS` | ثابت |
